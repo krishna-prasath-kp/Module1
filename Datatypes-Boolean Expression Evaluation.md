@@ -1,4 +1,5 @@
-# Ex 1: Datatypes - Boolean Expression Evaluation in Python
+
+# Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
 ## 🎯 Aim
 To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
@@ -14,31 +15,18 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-```python
-a = (0 == True)
-b = (False == False)
-c = True + True
-d = False + 9
-
-print("a is", a)
-print("b is", b)
-print("c:", c)
-print("d:", d)
+```py
+a=0==True
+b=False==False 
+c=True+True
+d=False+9
+print("a is",a)
+print("b is",b)
+print("c:",c)
+print("d:",d)
 ```
+## Output
+<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
 
-## 📤 Output
-```
-a is False
-b is True
-c: 2
-d: 9
-```
-
-**Why these values?** In Python, `True` is treated as `1` and `False` as `0`.
-- `0 == True` compares `0` with `1`, so it is `False`.
-- `False == False` is `True`.
-- `True + True` is `1 + 1 = 2`.
-- `False + 9` is `0 + 9 = 9`.
-
-## ✅ Result
-Thus, the Python program to evaluate boolean and arithmetic expressions involving `True` and `False` was written and executed successfully, and the output was verified.
+## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
